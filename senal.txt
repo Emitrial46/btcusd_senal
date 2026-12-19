@@ -1,16 +1,16 @@
 # Senal para BTC_Autonomo. La escribe una tarea programada (version ligera: precio y rango de 24 h).
 version=1
-edicion=BTC 19/12/2026 00:51 Madrid
-generado_utc=1797637860
-precio=45785.6
+edicion=BTC 19/12/2026 08:51 Madrid
+generado_utc=1797666660
+precio=47229.4
 sesgo=0
-techo=46026.71;46373.9
-cierre=45028.54;45462.53
-suelo=44117.17;44464.36
-banda1=43943.57;46547.49
-banda15=43509.59;46981.48
-sigma=867.97
-rango24=43772.8;46178.2
+techo=47267.09;47780.77
+cierre=45790.25;46432.35
+suelo=44441.83;44955.51
+banda1=44184.99;48037.61
+banda15=43542.89;48679.71
+sigma=1284.21
+rango24=43772.8;47331.7
 objetivo=siguiente_edicion
 noticias_utc=
 pausa_utc=
